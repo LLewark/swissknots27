@@ -301,7 +301,19 @@
 		position: relative;
 		background: #ddd url(../images/header.jpg) no-repeat;
 		background-size: cover;
-		background-position: 90% 45%; /* keeps sky, Alps, lake and château in view at all widths */
+		background-position: 90% 45%; /* keeps sky, Alps, lake and château in view on phones and small screens */
+	}
+
+	@media screen and (min-width: 1000px)
+	{
+		/* Wide screens: the photo is scaled to the full width, so keep the
+		   Alps just below the title and show as much of the town as fits.
+		   16.7vw = width-scaled distance from the image top to the Alps. */
+		#header
+		{
+			background-image: url(../images/header-wide.jpg);
+			background-position: 90% calc(130px - 16.7vw);
+		}
 	}
 
 	#logo
