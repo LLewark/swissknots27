@@ -301,6 +301,7 @@
 		position: relative;
 		background: #ddd url(../images/header.jpg) no-repeat;
 		background-size: cover;
+		background-position: 90% 45%; /* keeps sky, Alps, lake and château in view at all widths */
 	}
 
 	#logo
