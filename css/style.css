@@ -37,6 +37,11 @@
         .speakers td {
           width:300px;
           padding-bottom:15px;
+          vertical-align:top;
+        }
+
+        .speakers td:first-child {
+          padding-right:1.5em;
         }
 
         .participants td {
